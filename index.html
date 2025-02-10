@@ -1,0 +1,146 @@
+<!---
+Author: Juliana Mejia 
+Date: September 22, 2024
+Last Modification: September 29, 2024 / 10:30 AM
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta tags y configuración general -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOOD HEART</title>
+
+    <!-- Enlaces de estilos y fuentes -->
+    <link rel="icon" href="./src/imagen/estrella_logo.ico" type="image/x-icon">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/carousel.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header con navegación -->
+<header class="d-flex justify-content-between align-items-center p-2 bg-light" style="height: 60px;">
+    <div class="logo" style="max-width: 120px;">
+        <img src="./src/imagen/logo.ico" alt="Logotipo" style="width: 100%; height: auto;">
+    </div>
+    <nav>
+        <ul class="nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#" style="font-size: 14px; padding: 5px 10px;">Home</a>
+            </li>
+            <!-- <li class="nav-item">
+                <a class="nav-link" href="#" style="font-size: 14px; padding: 5px 10px;">Collection</a>
+            </li> -->
+            <li class="nav-item">
+                <a class="nav-link" href="./src/pages/contacto.html" style="font-size: 14px; padding: 5px 10px;">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="icons-container d-flex">
+        <a href="#" class="icon-link"><img src="./src/imagen/lupa.png" alt="Buscar" style="width: 24px;"></a>
+        <a href="./src/pages/carrito.html" class="icon-link ml-3"><img src="./src/imagen/buy.png" alt="Comprar" style="width: 24px;"></a>
+    </div>
+</header>
+
+
+    <!-- Carrusel con efecto fade -->
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./src/imagen/banner1.png" class="d-block w-100" alt="Imagen 1">
+          </div>
+          <div class="carousel-item">
+            <img src="./src/imagen/banner2.png" class="d-block w-100" alt="Imagen 2">
+          </div>
+          <div class="carousel-item">
+            <img src="./src/imagen/banner3.png" class="d-block w-100" alt="Imagen 3">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden"></span>
+          </button>
+      </div>
+      <div style="display: flex; justify-content: center; padding: 20px;">
+          <h1 style="font-size: 40px">New products</h1>  
+    </div>
+      <div id="productos" class="productos-contenedor"></div>
+
+        <!-- Los productos se insertarán aquí mediante JavaScript -->
+      </div>
+
+      <!-- Sección de Testimonios -->
+<div class="testimonials-section py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 h2">Lo que dicen nuestros clientes</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <img src="https://i.pinimg.com/564x/27/26/18/272618481b0d7bc69d6b8ece4cc4c614.jpg" alt="Cliente 1" class="testimonial-img mb-3 rounded-circle">
+                    <p class="testimonial-text">"La calidad de los productos es excelente y el servicio al cliente es de primera. ¡Totalmente recomendado!"</p>
+                    <h5 class="testimonial-name">Lisa</h5>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <img src="https://inkistyle.com/wp-content/uploads/2022/05/SS22-Korean-Fashion-Trend-Y2K-GI-DLE-Minnie.jpg" alt="Cliente 2" class="testimonial-img mb-3 rounded-circle">
+                    <p class="testimonial-text">"He comprado varias veces y siempre estoy encantado con la rapidez de la entrega y la calidad del producto."</p>
+                    <h5 class="testimonial-name">Ji hyo</h5>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial">
+                    <img src="https://i.pinimg.com/736x/ed/45/cc/ed45cc472ecbf343c00cad80d0de9503.jpg" alt="Cliente 3" class="testimonial-img mb-3 rounded-circle">
+                    <p class="testimonial-text">"Me encanta cómo cuidan los detalles, desde el empaque hasta el producto final. ¡Definitivamente volveré a comprar!"</p>
+                    <h5 class="testimonial-name">Jungkook</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- Footer con enlaces rápidos -->
+    <footer class="bg-light py-4">
+        <div class="container text-center">
+            <p>&copy; 2024 GOOD HEART by Juliana Mejia. Todos los derechos reservados.</p>
+            <div class="quick-links d-flex justify-content-center">
+                <a href="#" class="mx-3">
+                    <img src="./src/imagen/instagram.png" alt="Instagram" class="social-icon"> @good_heart
+                </a>
+                <a href="#" class="mx-3">
+                    <img src="./src/imagen/whatsapp.png" alt="WhatsApp" class="social-icon"> +57 315 3850993
+                </a>
+                <a href="#" class="mx-3">
+                    <img src="./src/imagen/pinterest.png" alt="Pinterest" class="social-icon"> @good_heart
+                </a>
+            </div>
+            <p class="mt-2">info@goodheart.com</p>
+        </div>
+    </footer>
+
+    <!-- Solo Bootstrap 5 JavaScript (sin jQuery ni Popper.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- El script principal (products.js) -->
+    <script src="./js/products.js"></script>
+</body>
+
+</html>

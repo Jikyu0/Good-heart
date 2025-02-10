@@ -1,0 +1,52 @@
+footer {
+    display: flex;
+    /* Usar Flexbox en el footer */
+    justify-content: space-between;
+    /* Espacio entre los elementos del footer */
+    align-items: center;
+    /* Alinear verticalmente */
+    padding: 3%;
+    background-color: #F5F2FB;
+    color: #EA65A4;
+    margin-top: 20px;
+}
+
+.quick-links {
+    display: flex;
+    /* Usar Flexbox para alinear los iconos */
+    align-items: center;
+    /* Alinear verticalmente */
+}
+
+.quick-links a {
+    margin-right: 15px;
+    /* Espacio entre los iconos */
+    display: inline-block;
+    /* Usar inline-block para alinear verticalmente */
+    vertical-align: middle;
+    /* Alinear verticalmente */
+}
+
+.quick-links img {
+    vertical-align: middle;
+    /* Alinear verticalmente las imágenes */
+}
+
+.social-icon {
+    width: 24px;
+    /* Ajusta el tamaño del icono */
+    height: 24px;
+    /* Ajusta el tamaño del icono */
+}
+
+.quick-links a {
+    color: #EA65A4;
+    /* Color de los enlaces rápidos */
+    text-decoration: none;
+    /* Sin subrayado */
+}
+
+.quick-links a:hover {
+    text-decoration: underline;
+    /* Subrayado al pasar el ratón */
+}
