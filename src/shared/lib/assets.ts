@@ -1,4 +1,4 @@
-/** Resolves a file in /public against the deploy base (e.g. /Good-heart/). */
+/** Resolves a file in /public against the deploy base. */
 export const assetUrl = (path: string): string => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 
 export const productImageUrl = (slug: string, variant: 'main' | 'detail' = 'main'): string =>

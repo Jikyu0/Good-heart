@@ -3,7 +3,7 @@
 **Concept e-commerce store for handmade Y2K / coquette beaded necklaces.**
 A portfolio piece by **Juliana Mejia** (UX/UI design + frontend development).
 
-Live demo: https://jikyu0.github.io/Good-heart/
+Live demo: https://good-heart.vercel.app/
 
 > **Concept store.** No real products are sold and no payment is ever processed. Product and banner imagery was generated with AI. Contact details (+57 300 000 0000, hola@goodheart.example) and testimonials are fictional.
 
@@ -66,13 +66,13 @@ src/
 
 ## GitHub Pages
 
-`vite.config.ts` sets `base: '/Good-heart/'`. Public assets are resolved through `import.meta.env.BASE_URL`. The build copies `index.html` to `404.html`, so deep links such as `/Good-heart/product/heart` load the SPA, and React Router (with `basename`) resolves them. The workflow in `.github/workflows/deploy.yml` runs lint → test → build on Node 22.
+Deployed on Vercel at the domain root; `vercel.json` rewrites every path to `index.html`, so deep links such as `/product/heart` resolve through React Router. The GitHub workflow in `.github/workflows/ci.yml` runs lint → test → build on Node 22 for every push and pull request.
 
 ## Scripts
 
 ```bash
 npm install
-npm run dev     # http://localhost:5173/Good-heart/
+npm run dev     # http://localhost:5173/
 npm test        # Vitest (unit + component + checkout flow)
 npm run lint
 npm run build   # type-check + production build (dist/, incl. 404.html)
